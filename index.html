@@ -1,0 +1,201 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rosaline</title><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Playfair+Display:wght@400;600&family=Quicksand:wght@300;400&display=swap" rel="stylesheet"><style>
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Quicksand',sans-serif;
+  color:#efeaf5;
+  background:radial-gradient(circle at 20% 10%,#2a2233,#0b0910 70%);
+  overflow-x:hidden;
+}
+
+/* subtle stars */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:radial-gradient(white 1px, transparent 1px);
+  background-size:40px 40px;
+  opacity:0.05;
+  pointer-events:none;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px 70px;
+}
+
+.card{
+  background:#14111a;
+  border:1px solid #2f2839;
+  border-radius:22px;
+  padding:40px;
+  box-shadow:0 0 40px rgba(0,0,0,0.7);
+}
+
+.header{
+  display:flex;
+  gap:35px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.avatar{
+  width:210px;
+  border-radius:16px;
+  border:1px solid #2f2839;
+  box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+
+.title-area h1{
+  font-family:'Playfair Display',serif;
+  font-size:48px;
+  margin:0;
+  letter-spacing:2px;
+}
+
+.subtitle{
+  opacity:0.8;
+  font-style:italic;
+  margin-top:5px;
+}
+
+.info{
+  margin-top:12px;
+  font-size:14px;
+  opacity:0.8;
+}
+
+.section{
+  margin-top:35px;
+}
+
+.section h2{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  font-size:28px;
+  letter-spacing:1px;
+  border-bottom:1px solid #2f2839;
+  padding-bottom:6px;
+}
+
+ul{
+  line-height:1.7;
+  padding-left:20px;
+}
+
+.tag{
+  display:inline-block;
+  padding:5px 11px;
+  margin:4px;
+  border-radius:20px;
+  font-size:12px;
+  border:1px solid #30293b;
+  background:#191524;
+}
+
+.notice{
+  margin-top:10px;
+  background:#1a1523;
+  border:1px solid #322b3e;
+  padding:18px;
+  border-radius:12px;
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* visual novel dialogue box */
+.vn-box{
+  margin-top:45px;
+  background:#0f0c14;
+  border:1px solid #2f2839;
+  border-radius:16px;
+  padding:22px;
+  position:relative;
+}
+
+.vn-name{
+  position:absolute;
+  top:-14px;
+  left:18px;
+  background:#14111a;
+  border:1px solid #2f2839;
+  padding:4px 12px;
+  border-radius:8px;
+  font-family:'Playfair Display',serif;
+}
+
+.vn-text{
+  font-size:15px;
+  line-height:1.7;
+  opacity:0.9;
+}
+
+.footer{
+  text-align:center;
+  margin-top:40px;
+  font-size:14px;
+  opacity:0.65;
+}
+
+@media(max-width:700px){
+
+.header{
+  flex-direction:column;
+  text-align:center;
+}
+
+.avatar{
+  width:180px;
+}
+
+}
+
+</style></head><body><div class="container"><div class="card"><div class="header"><img src="character.png" class="avatar" alt="character avatar"><div class="title-area"><h1>Rosaline</h1><div class="subtitle">a quiet whimsical corner of fiction and gentle obsessions</div><div class="info">age: 20 • interests: videogames, literature, anime, astrology</div></div></div><div class="section">
+<h2>literature</h2>
+<ul>
+<li>deep appreciation for classic literature</li>
+<li>great admiration for ursula k. le guin</li>
+<li>favorite works include <i>a wizard of earthsea</i>, <i>the tombs of atuan</i>, and <i>the left hand of darkness</i></li>
+</ul>
+</div><div class="section">
+<h2>anime</h2>
+<ul>
+<li>fate series</li>
+<li>fullmetal alchemist</li>
+<li>monogatari series</li>
+<li>the fragrant flower blooms with dignity</li>
+<li>jujutsu kaisen</li>
+</ul>
+</div><div class="section">
+<h2>videogames</h2>
+<ul>
+<li>large fan of <b>alan wake</b></li>
+<li>great admirer of remedy entertainment and sam lake</li>
+<li>great appreciation for hideo kojima and his works</li>
+</ul>
+</div><div class="section">
+<h2>preferences</h2>
+<ul>
+<li>strong preference for female characters</li>
+<li>dni: extreme haters of female characters</li>
+</ul>
+</div><div class="section">
+<h2>topics</h2><span class="tag">videogames</span> <span class="tag">literature</span> <span class="tag">anime</span> <span class="tag">astrology</span> <span class="tag">fiction analysis</span>
+
+</div><div class="section">
+<h2>notice</h2><div class="notice">
+this page may reference media that some may consider sensitive or problematic. i engage with fiction as fiction and maintain a clear distinction between fictional narratives and real world values. discretion is advised for highly sensitive audiences.
+</div></div><div class="vn-box"><div class="vn-name">rosaline</div><div class="vn-text">
+welcome, traveler. you have wandered into a quiet corner of the internet. here you may find fragments of stories, games, literature and thoughts about fiction. if this atmosphere pleases you, feel free to stay a while and explore.
+</div></div><div class="footer">
+thank you for visiting this small whimsical place.
+</div></div></div></body>
+  </html>
